@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday 💖</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        font-family: 'Comic Sans MS', cursive;
+        background-color: #ffeef2;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    img {
+        width: 90%;
+        max-width: 400px;
+        border-radius: 20px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    .sticker {
+        margin-top: 20px;
+        font-size: 40px;
+        cursor: pointer;
+        animation: bounce 1.5s infinite;
+    }
+
+    @keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    .message {
+        display: none;
+        margin-top: 20px;
+        padding: 15px;
+        background: white;
+        border-radius: 15px;
+        width: 90%;
+        max-width: 400px;
+        margin-left: auto;
+        margin-right: auto;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        font-size: 16px;
+        color: #ff4d6d;
+    }
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Image -->
+    <img src="1000460471.png" alt="Birthday Image">
+
+    <!-- Sticker -->
+    <div class="sticker" onclick="showMessage()">💌</div>
+
+    <!-- Message -->
+    <div class="message" id="msg">
+        Happiest Birthday To The Most Precious Person In My Life💗 .... <br><br>
+        You are my everything and I'm so lucky to have you in my Life 🧿..... <br><br>
+        Thank you for being My Partner , My Best Friend , My Safest Place and My Greatest Joy 🥂..... <br><br>
+        May this birthday be filled with all the happiness you bring into my world every day🎀..... <br><br>
+        You will always gonna be my kuchi puchi puuu🍑🫧... <br><br>
+        I love youu Zee ❤️
+    </div>
+
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("msg").style.display = "block";
+}
+</script>
+
+</body>
+</html>
